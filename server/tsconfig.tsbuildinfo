@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/config/config.ts","./src/http/serverinit.ts","./src/http/routes/roomroutes.ts","./src/http/routes/signinroutes.ts","./src/http/utils/utils.ts","./src/models/model.ts","./src/ws/ws.handlers.ts","./src/ws/ws.server.ts","./src/ws/ws.types.ts"],"version":"5.9.3"}
